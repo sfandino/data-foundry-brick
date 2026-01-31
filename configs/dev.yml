@@ -1,0 +1,11 @@
+environment: dev
+
+tables:
+  bronze: dev_bronze.raw_events
+  silver: dev_silver.events_clean
+
+# Column in the bronze table that contains a JSON string payload
+raw_json_col: raw_json
+
+# Optional operational knobs
+write_mode: overwrite   # overwrite|append

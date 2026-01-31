@@ -1,0 +1,8 @@
+environment: prod
+
+tables:
+  bronze: prod_bronze.raw_events
+  silver: prod_silver.events_clean
+
+raw_json_col: raw_json
+write_mode: append   # typically append in prod
